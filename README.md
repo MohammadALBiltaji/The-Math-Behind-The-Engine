@@ -7,10 +7,24 @@
 Book 3 of the <i>AI For Everybody</i> series, by Mohammad AL-Biltaji</p>
 
 <p align="center">
-  <a href="AI%20For%20Everybody%20The%20Math%20Behind%20The%20Engine.pdf"><b>📖 Read the book (PDF)</b></a>
+  <a href="AI%20For%20Everybody%20The%20Math%20Behind%20The%20Engine.pdf"><b>📖 Read the book (PDF)</b></a> · <a href="The-Math-Behind-The-Engine-Arabic.pdf"><b>📖 النسخة العربية (PDF)</b></a>
 </p>
 
 ---
+
+## النسخة العربية
+
+<div dir="rtl">
+
+<p align="center"><img src="The-Math-Behind-The-Engine-Arabic-Cover.jpg" alt="غلاف الرياضيات خلف المحرّك" width="220"></p>
+
+<p align="center"><b>«الرياضيات خلف المحرّك»</b><br>إن كنت ما زلت تصاب بالهلع حين ترى معادلة رياضية، فهذا الكتاب لك.</p>
+
+<p align="center"><a href="The-Math-Behind-The-Engine-Arabic.pdf"><b>📖 اقرأ النسخة العربية (PDF)</b></a></p>
+
+الطبعة العربية الأولى، مترجمة عن النسخة الإنجليزية، بنفس الرخصة. الرقم المعياري الدولي (ISBN) للطبعة العربية قيد الإصدار.
+
+</div>
 
 ## What is this?
 
