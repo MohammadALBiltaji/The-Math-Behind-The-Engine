@@ -58,7 +58,7 @@ The book assumes you have read *AI For Everybody*, but every prerequisite is rev
 
 ## Support the work
 
-This book is free to read here, and it always will be. If you'd like to support it, you can buy a copy from the author's store. Same book, and it helps fund the next one.
+This book is free to read here, and it always will be. If you'd like to support it, you can buy a copy from the author's store, [Biji Books on Payhip](https://payhip.com/BijiBooks). Same book, and it helps fund the next one.
 
 ## Feedback
 
