@@ -14,7 +14,7 @@ and understand every piece of it.
 
 ## 📖 Read the book
 
-- [AI For Everybody The Math Behind The Engine (PDF)](./AI%20For%20Everybody%20The%20Math%20Behind%20The%20Engine-1.pdf)
+- [AI For Everybody The Math Behind The Engine (PDF)](./AI%20For%20Everybody%20The%20Math%20Behind%20The%20Engine.pdf)
 
 ## How the book works
 
